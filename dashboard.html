@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Marketing Quest Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#4c1d95);
+color:white;
+min-height:100vh;
+padding:40px;
+}
+
+h1{
+text-align:center;
+font-size:48px;
+margin-bottom:30px;
+}
+
+.profile{
+text-align:center;
+margin-bottom:40px;
+}
+
+.avatar{
+width:120px;
+height:120px;
+margin:auto;
+border-radius:50%;
+background:linear-gradient(45deg,#8b5cf6,#d946ef);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:60px;
+box-shadow:0 0 25px #8b5cf6;
+margin-bottom:20px;
+}
+
+#playerName{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.profile p{
+color:#d8b4fe;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-bottom:40px;
+}
+
+.box{
+width:220px;
+padding:25px;
+background:#1f1147;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 20px rgba(139,92,246,.4);
+transition:.3s;
+}
+
+.box:hover{
+transform:translateY(-8px);
+}
+
+.box h2{
+font-size:18px;
+margin-bottom:10px;
+}
+
+.box h3{
+font-size:30px;
+}
+
+.progress-section{
+max-width:900px;
+margin:auto;
+margin-bottom:50px;
+}
+
+.progress-section h2{
+text-align:center;
+margin-bottom:15px;
+}
+
+.progress-bar{
+width:100%;
+height:35px;
+background:#2d1b69;
+border-radius:50px;
+overflow:hidden;
+}
+
+#progressFill{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#8b5cf6,#d946ef);
+display:flex;
+justify-content:center;
+align-items:center;
+font-weight:bold;
+transition:1s;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+background:#1f1147;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 20px rgba(168,85,247,.4);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h2{
+margin-bottom:15px;
+}
+
+.card p{
+margin-bottom:20px;
+line-height:1.6;
+}
+
+button{
+padding:14px 25px;
+border:none;
+border-radius:10px;
+background:linear-gradient(45deg,#8b5cf6,#d946ef);
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎮 Marketing Quest Dashboard</h1>
+
+<div class="profile">
+
+<div class="avatar">
+👩🏻‍💻
+</div>
+
+<h2 id="playerName">Welcome</h2>
+
+<p>Your Digital Marketing Journey Begins!</p>
+
+</div>
+
+<div class="stats">
+
+<div class="box">
+<h2>⭐ XP</h2>
+<h3 id="xp">0</h3>
+</div>
+
+<div class="box">
+<h2>🎯 Current Level</h2>
+<h3 id="level">1</h3>
+</div>
+
+<div class="box">
+<h2>❤️ Lives</h2>
+<h3 id="lives">3</h3>
+</div>
+
+<div class="box">
+<h2>🏆 Badge</h2>
+<h3 id="badge">Beginner</h3>
+</div>
+
+</div>
+
+<div class="progress-section">
+
+<h2>Overall Progress</h2>
+
+<div class="progress-bar">
+<div id="progressFill">0%</div>
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h2>📱 Level 1</h2>
+<p>Social Media Marketing Challenge</p>
+<button id="level1Btn" onclick="location.href='level1.html'">
+▶ Play
+</button>
+</div>
+
+<div class="card">
+<h2>🔍 Level 2</h2>
+<p>SEO Escape Challenge</p>
+<button id="level2Btn" onclick="location.href='level2.html'">
+▶ Play
+</button>
+</div>
+
+<div class="card">
+<h2>📧 Level 3</h2>
+<p>Email Marketing Challenge</p>
+<button id="level3Btn" onclick="location.href='level3.html'">
+▶ Play
+</button>
+</div>
+
+<div class="card">
+<h2>💰 Level 4</h2>
+<p>Google Ads Challenge</p>
+<button id="level4Btn" onclick="location.href='level4.html'">
+▶ Play
+</button>
+</div>
+
+<div class="card">
+<h2>📊 Level 5</h2>
+<p>Analytics Challenge</p>
+<button id="level5Btn" onclick="location.href='level5.html'">
+▶ Play
+</button>
+</div>
+
+<div class="card">
+<h2>🏆 Certificate</h2>
+<p>Complete all 5 levels to unlock your certificate.</p>
+<button id="certificateBtn" disabled>
+🔒 Locked
+</button>
+</div>
+
+</div>
+
+<br><br>
+
+<div style="text-align:center;">
+
+<button onclick="resetGame()">
+🔄 Reset Game
+</button>
+
+</div>
+
+<!-- Load Game Script -->
+<script src="js/script.js"></script>
+
+<script>
+loadPlayer();
+updateDashboard();
+
+// Level 1
+level1Btn.disabled = false;
+level1Btn.innerHTML = "▶ Play";
+
+// Level 2
+level2Btn.disabled = !player.completedLevels.includes(1);
+level2Btn.innerHTML = player.completedLevels.includes(1) ? "▶ Play" : "🔒 Locked";
+
+// Level 3
+level3Btn.disabled = !player.completedLevels.includes(2);
+level3Btn.innerHTML = player.completedLevels.includes(2) ? "▶ Play" : "🔒 Locked";
+
+// Level 4
+level4Btn.disabled = !player.completedLevels.includes(3);
+level4Btn.innerHTML = player.completedLevels.includes(3) ? "▶ Play" : "🔒 Locked";
+
+// Level 5
+level5Btn.disabled = !player.completedLevels.includes(4);
+level5Btn.innerHTML = player.completedLevels.includes(4) ? "▶ Play" : "🔒 Locked";
+
+// Certificate
+if(player.completedLevels.includes(5)){
+    certificateBtn.disabled = false;
+    certificateBtn.innerHTML = "🏆 View Certificate";
+    certificateBtn.onclick = function(){
+        location.href = "certificate.html";
+    };
+}else{
+    certificateBtn.disabled = true;
+    certificateBtn.innerHTML = "🔒 Locked";
+}
+
+</script>
+</body>
+</html>

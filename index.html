@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Quest</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+
+        <div class="logo">
+            🎮 Marketing <span>Quest</span>
+        </div>
+
+        <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+
+    </nav>
+
+    <!-- Hero Section -->
+   <section id="home" class="hero">
+
+        <h1>Digital Marketing Escape Room</h1>
+
+        <p class="tagline">
+            Learn Marketing by Playing
+        </p>
+
+        <p class="description">
+            Complete exciting missions, solve digital marketing challenges,
+            earn XP, unlock levels, and become a Marketing Master.
+        </p>
+
+        <!-- Player Name Input -->
+        <input
+type="text"
+id="playerInput"
+placeholder="👤 Enter Your Name">
+        <br>
+
+        <!-- Start Button -->
+        <button class="start-btn" onclick="startGame()">
+🚀 Start Adventure
+</button>
+    </section>
+<!-- Contact Section -->
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+
+        <input 
+        type="text" 
+        id="name" 
+        placeholder="Your Name"
+        required>
+
+        <input 
+        type="email" 
+        id="email" 
+        placeholder="Your Email"
+        required>
+
+        <textarea 
+        id="message" 
+        placeholder="Your Message"
+        required></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+<section id="about">
+
+    <h2>About Marketing Quest</h2>
+
+    <p>
+        Marketing Quest is an interactive Digital Marketing Escape Room.
+        Players solve fun challenges, earn XP, unlock levels,
+        and improve their digital marketing skills through gameplay.
+    </p>
+
+</section>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

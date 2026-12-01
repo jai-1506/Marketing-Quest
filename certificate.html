@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Marketing Quest Certificate</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#4c1d95);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+.certificate{
+width:800px;
+max-width:100%;
+background:white;
+color:#222;
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 35px rgba(0,0,0,.35);
+}
+
+h1{
+font-size:42px;
+color:#7c3aed;
+margin-bottom:20px;
+}
+
+h2{
+font-size:32px;
+margin:15px 0;
+}
+
+p{
+font-size:18px;
+margin:12px 0;
+line-height:1.6;
+}
+
+.badge{
+font-size:26px;
+font-weight:bold;
+color:#7c3aed;
+margin:15px 0;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+button{
+padding:15px 35px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#7c3aed;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* PRINT SETTINGS */
+
+@media print{
+
+body{
+background:white;
+padding:0;
+margin:0;
+display:block;
+}
+
+.certificate{
+width:100%;
+max-width:100%;
+padding:30px;
+border-radius:0;
+box-shadow:none;
+margin:0;
+page-break-inside:avoid;
+break-inside:avoid;
+}
+
+.buttons{
+display:none;
+}
+
+@page{
+size:A4 portrait;
+margin:12mm;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="certificate">
+
+<h1>🏆 Certificate of Achievement</h1>
+
+<p>This certificate is proudly presented to</p>
+
+<h2 id="playerName"></h2>
+
+<p>for successfully completing all challenges in</p>
+
+<h2>Marketing Quest</h2>
+
+<p class="badge" id="badge"></p>
+
+<p>Total XP Earned</p>
+
+<h2 id="xp"></h2>
+
+<p>🎉 Congratulations on becoming a Digital Marketing Master!</p>
+
+<div class="buttons">
+
+<button onclick="downloadCertificate()">
+📄 Download Certificate
+</button>
+
+<button onclick="location.href='dashboard.html'">
+🏠 Back to Dashboard
+</button>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+<script>
+
+loadPlayer();
+
+document.getElementById("playerName").innerHTML = player.name;
+document.getElementById("badge").innerHTML = player.badge;
+document.getElementById("xp").innerHTML = player.xp + " XP";
+
+function downloadCertificate(){
+window.print();
+}
+
+</script>
+
+</body>
+</html>

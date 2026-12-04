@@ -273,12 +273,23 @@ transform:scale(1.05);
     }
 
     .stats {
-        grid-template-columns: 1fr;
-        gap: 15px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
     }
 
     .box {
-        max-width: 100%;
+        width: 100%;
+        padding: 18px 8px;
+    }
+
+    .box h2 {
+        font-size: 14px;
+    }
+
+    .box h3 {
+        font-size: 20px;
+        overflow-wrap: anywhere;
     }
 
     .grid {

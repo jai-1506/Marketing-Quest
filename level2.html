@@ -88,6 +88,100 @@ margin-top:25px;
 width:100%;
 }
 
+/* ===== LEVEL 2 MOBILE RESPONSIVE ===== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 25px 15px;
+        align-items: flex-start;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 600px;
+        padding: 30px 20px;
+        margin: auto;
+    }
+
+    .top-bar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    h1 {
+        font-size: 30px;
+        line-height: 1.4;
+    }
+
+    .question {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+
+    .options {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 14px 10px;
+    }
+
+    #result {
+        font-size: 18px;
+    }
+}
+
+/* Small mobile phones */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 24px 15px;
+        border-radius: 16px;
+    }
+
+    .top-bar {
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .question {
+        font-size: 16px;
+        margin-bottom: 22px;
+    }
+
+    .options {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .options button {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    #result {
+        font-size: 17px;
+    }
+
+    #nextBtn {
+        font-size: 15px;
+    }
+}
+
 </style>
 
 </head>

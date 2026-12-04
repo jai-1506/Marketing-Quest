@@ -165,6 +165,125 @@ transition:.3s;
 button:hover{
 transform:scale(1.05);
 }
+    
+/* ===== DASHBOARD MOBILE RESPONSIVE ===== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 34px;
+        line-height: 1.35;
+        margin-bottom: 25px;
+    }
+
+    #playerName {
+        font-size: 27px;
+    }
+
+    .avatar {
+        width: 100px;
+        height: 100px;
+        font-size: 48px;
+    }
+
+    .profile p {
+        font-size: 15px;
+    }
+
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .box {
+        width: 100%;
+        padding: 20px 10px;
+    }
+
+    .box h2 {
+        font-size: 16px;
+    }
+
+    .box h3 {
+        font-size: 25px;
+        overflow-wrap: anywhere;
+    }
+
+    .progress-section {
+        width: 100%;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .card {
+        padding: 18px 12px;
+    }
+
+    .card h2 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 12px 15px;
+        max-width: 100%;
+    }
+}
+
+/* Small mobile phones */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+        line-height: 1.4;
+    }
+
+    #playerName {
+        font-size: 24px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .box {
+        max-width: 100%;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 22px 18px;
+    }
+
+    .progress-bar {
+        height: 25px;
+    }
+
+    .progress-section h2 {
+        font-size: 20px;
+    }
+}
+
 
 </style>
 
